@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            Autumn Coffee | Thưởng Thức Hương Vị Mùa Thu Trong Từng Tách Cà Phê
+        </title>
+        <meta
+            name="description"
+            content="Autumn Coffee - Quán cà phê mang phong cách ấm áp, tối giản và sang trọng lấy cảm hứng từ mùa thu. Không gian ấm cúng, nguyên liệu chất lượng, phục vụ tận tình."
+        />
+
+        <!-- Google Fonts: Playfair Display & Inter -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- FontAwesome Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+
+        <!-- Main Stylesheet -->
+        <link rel="stylesheet" href="./css/reset.css" />
+        <link rel="stylesheet" href="./css/style.css" />
+    </head>
+    <body>
+        <!-- STICKY NAVBAR -->
+        <header class="navbar" id="navbar">
+            <div class="container nav-container">
+                <a href="#trang-chu" class="logo" id="nav-logo">
+                    <span class="logo-icon"
+                        ><i class="fa-solid fa-leaf"></i
+                    ></span>
+                    <span class="logo-text">Autumn <span>Coffee</span></span>
+                </a>
+
+                <!-- Navigation Links in pure Vietnamese -->
+                <nav class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a
+                                href="#trang-chu"
+                                class="nav-link active"
+                                id="nav-link-home"
+                                >Trang chủ</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a
+                                href="#thuc-don"
+                                class="nav-link"
+                                id="nav-link-menu"
+                                >Thực đơn</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a
+                                href="#ve-chung-toi"
+                                class="nav-link"
+                                id="nav-link-about"
+                                >Về chúng tôi</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a
+                                href="#lien-he"
+                                class="nav-link"
+                                id="nav-link-contact"
+                                >Liên hệ</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="nav-actions">
+                    <!-- Cart Trigger Button -->
+                    <button
+                        class="cart-trigger-btn"
+                        id="cart-trigger"
+                        aria-label="Giỏ hàng"
+                    >
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-count-badge" id="cart-count">0</span>
+                    </button>
+
+                    <button
+                        class="btn btn-primary nav-cta-desktop"
+                        id="btn-reserve-nav"
+                    >
+                        Đặt bàn ngay
+                    </button>
+                    <button
+                        class="hamburger-btn"
+                        id="hamburger-btn"
+                        aria-label="Bật tắt menu"
+                    >
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="trang-chu">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-mug-hot"></i> Dấu Ấn Mùa Thu
+                    </div>
+                    <h1 class="hero-title">Cà phê ấm – Trọn khoảnh khắc</h1>
+                    <p class="hero-description">
+                        Thưởng thức hương vị mùa thu trong từng tách cà phê.
+                        Không gian ấm áp, tinh tế và khoảnh khắc thư thái dành
+                        riêng cho bạn.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a
+                            href="#thuc-don"
+                            class="btn btn-primary btn-lg"
+                            id="btn-hero-menu"
+                        >
+                            <span>Xem thực đơn</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <button
+                            class="btn btn-secondary btn-lg"
+                            id="btn-hero-reserve"
+                        >
+                            <i class="fa-regular fa-calendar-check"></i>
+                            <span>Đặt bàn ngay</span>
+                        </button>
+                    </div>
+
+                    <!-- GIÁ TRỊ NỔI BẬT (Feature Cards) -->
+                    <div class="hero-core-cards">
+                        <!-- Card 1 -->
+                        <div class="core-card">
+                            <div class="core-card-icon">
+                                <i class="fa-solid fa-couch"></i>
+                            </div>
+                            <div class="core-card-info">
+                                <h3>Không gian ấm cúng</h3>
+                                <p>
+                                    Không gian thư giãn với ánh đèn vàng và nội
+                                    thất gỗ.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="core-card">
+                            <div class="core-card-icon">
+                                <i class="fa-solid fa-mug-hot"></i>
+                            </div>
+                            <div class="core-card-info">
+                                <h3>Nguyên liệu chất lượng</h3>
+                                <p>
+                                    Thức uống được pha chế từ nguyên liệu tuyển
+                                    chọn.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="core-card">
+                            <div class="core-card-icon">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <div class="core-card-info">
+                                <h3>Phục vụ tận tình</h3>
+                                <p>
+                                    Luôn sẵn sàng mang đến trải nghiệm tốt nhất
+                                    cho khách hàng.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED MENU SECTION -->
+        <section class="menu-section" id="thuc-don">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Thực đơn mùa thu</span>
+                    <h2 class="section-title">Thức uống nổi bật</h2>
+                    <p class="section-desc">
+                        Mỗi thức uống là một giai điệu dịu êm của mùa thu, hòa
+                        quyện giữa nốt đắng thanh dịu và hương vị ngọt ngào ấm
+                        áp.
+                    </p>
+                </div>
+
+                <!-- Menu Category Tabs -->
+                <div class="menu-tabs" id="menu-tabs">
+                    <button
+                        class="tab-btn active"
+                        data-category="all"
+                        id="tab-all"
+                    >
+                        Tất cả
+                    </button>
+                    <button
+                        class="tab-btn"
+                        data-category="autumn"
+                        id="tab-autumn"
+                    >
+                        Đặc biệt mùa thu
+                    </button>
+                    <button
+                        class="tab-btn"
+                        data-category="espresso"
+                        id="tab-espresso"
+                    >
+                        Cà phê truyền thống
+                    </button>
+                    <button
+                        class="tab-btn"
+                        data-category="pastry"
+                        id="tab-pastry"
+                    >
+                        Bánh ngọt
+                    </button>
+                </div>
+
+                <!-- 4 Featured Menu Cards Grid -->
+                <div class="menu-grid" id="menu-grid">
+                    <!-- Card 1 -->
+                    <div class="menu-card" data-category="autumn">
+                        <div class="card-image-wrap">
+                            <img
+                                src="./img/latte.png"
+                                alt="Cà Phê Latte Quế Caramel Mùa Thu"
+                                loading="lazy"
+                            />
+                            <span class="badge-tag">Bán chạy nhất</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <h3 class="card-title">
+                                    Latte Quế Caramel Mùa Thu
+                                </h3>
+                                <span class="card-price">65.000đ</span>
+                            </div>
+                            <p class="card-desc">
+                                Cà phê Espresso đậm đà kết hợp sốt caramel quế
+                                vàng óng, đệm sữa tươi mịn mượt và hương thơm
+                                thảo mộc dịu ấm.
+                            </p>
+                            <div class="card-footer">
+                                <span class="item-tag"
+                                    ><i class="fa-solid fa-fire"></i> Phục vụ
+                                    Nóng / Đá</span
+                                >
+                                <button
+                                    class="btn btn-accent btn-sm btn-add-to-cart"
+                                    data-id="item-1"
+                                    data-name="Latte Quế Caramel Mùa Thu"
+                                    data-price="65000"
+                                    data-image="assets/images/latte.png"
+                                    id="btn-add-1"
+                                >
+                                    <i class="fa-solid fa-plus"></i>
+                                    <span>Thêm vào giỏ</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="menu-card" data-category="autumn">
+                        <div class="card-image-wrap">
+                            <img
+                                src="./img/coldbrew.png"
+                                alt="Cà Phê Ủ Lạnh Phong Sáp Cam Sấy"
+                                loading="lazy"
+                            />
+                            <span class="badge-tag accent-badge"
+                                >Món đặc trưng</span
+                            >
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <h3 class="card-title">
+                                    Cà Phê Ủ Lạnh Phong Sáp Cam Sấy
+                                </h3>
+                                <span class="card-price">60.000đ</span>
+                            </div>
+                            <p class="card-desc">
+                                Cà phê ủ lạnh 16 tiếng với siro phong tự nhiên
+                                cùng lát cam sấy khô, mang vị ngọt thanh lưu lại
+                                trên đầu lưỡi.
+                            </p>
+                            <div class="card-footer">
+                                <span class="item-tag"
+                                    ><i class="fa-solid fa-snowflake"></i> Phục
+                                    vụ Lạnh</span
+                                >
+                                <button
+                                    class="btn btn-accent btn-sm btn-add-to-cart"
+                                    data-id="item-2"
+                                    data-name="Cà Phê Ủ Lạnh Phong Sáp Cam Sấy"
+                                    data-price="60000"
+                                    data-image="autumn_coffee/img/coldbrew.png"
+                                    id="btn-add-2"
+                                >
+                                    <i class="fa-solid fa-plus"></i>
+                                    <span>Thêm vào giỏ</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="menu-card" data-category="espresso">
+                        <div class="card-image-wrap">
+                            <img
+                                src="./img/cappuccino.png"
+                                alt="Cappuccino Mật Ong Vani Quế"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <h3 class="card-title">
+                                    Cappuccino Mật Ong Quế
+                                </h3>
+                                <span class="card-price">55.000đ</span>
+                            </div>
+                            <p class="card-desc">
+                                Lớp bọt sữa dày mịn cùng mật ong rừng tự nhiên
+                                và bột quế mịn, lan tỏa hơi ấm ngọt ngào mùa se
+                                lạnh.
+                            </p>
+                            <div class="card-footer">
+                                <span class="item-tag"
+                                    ><i class="fa-solid fa-mug-hot"></i> Phục vụ
+                                    Nóng</span
+                                >
+                                <button
+                                    class="btn btn-accent btn-sm btn-add-to-cart"
+                                    data-id="item-3"
+                                    data-name="Cappuccino Mật Ong Quế"
+                                    data-price="55000"
+                                    data-image="autumn_coffee/img/cappuccino.png"
+                                    id="btn-add-3"
+                                >
+                                    <i class="fa-solid fa-plus"></i>
+                                    <span>Thêm vào giỏ</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="menu-card" data-category="pastry">
+                        <div class="card-image-wrap">
+                            <img
+                                src="./img/croissant.png"
+                                alt="Bánh Croissant Hạt Dẻ Nướng Mật Ong"
+                                loading="lazy"
+                            />
+                            <span class="badge-tag">Mới ra mắt</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <h3 class="card-title">
+                                    Bánh Croissant Hạt Dẻ Mật Ong
+                                </h3>
+                                <span class="card-price">48.000đ</span>
+                            </div>
+                            <p class="card-desc">
+                                Bánh sừng bò nướng giòn rụm bọc nhân kem hạt dẻ
+                                nướng thơm phức và sốt mật ong mịn béo hài hòa.
+                            </p>
+                            <div class="card-footer">
+                                <span class="item-tag"
+                                    ><i class="fa-solid fa-cookie-bite"></i>
+                                    Nướng mới trong ngày</span
+                                >
+                                <button
+                                    class="btn btn-accent btn-sm btn-add-to-cart"
+                                    data-id="item-4"
+                                    data-name="Bánh Croissant Hạt Dẻ Mật Ong"
+                                    data-price="48000"
+                                    data-image="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+                                    id="btn-add-4"
+                                >
+                                    <i class="fa-solid fa-plus"></i>
+                                    <span>Thêm vào giỏ</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="ve-chung-toi">
+            <div class="container about-container">
+                <div class="about-image-column">
+                    <div class="about-img-frame">
+                        <img
+                            src="./img/about.png"
+                            alt="Không gian Autumn Coffee"
+                            loading="lazy"
+                        />
+                        <div class="about-experience-badge">
+                            <span class="exp-number">100%</span>
+                            <span class="exp-text"
+                                >Tận tụy phục vụ & Nguyên liệu tuyển chọn</span
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text-column">
+                    <span class="section-subtitle">Về chúng tôi</span>
+                    <h2 class="section-title">
+                        Gói trọn mùa thu trong mỗi tách cà phê
+                    </h2>
+                    <p class="about-text">
+                        Tại <strong>Autumn Coffee</strong>, chúng tôi tin rằng
+                        mùa thu không chỉ là một mùa trong năm, mà là một trạng
+                        thái tâm hồn – tĩnh lặng, nhẹ nhàng và đong đầy xúc cảm.
+                    </p>
+
+                    <!-- 3 Core Highlights (Thuần Việt 100%) -->
+                    <div class="about-highlights-list">
+                        <!-- Item 1: Không gian ấm cúng -->
+                        <div class="about-highlight-card">
+                            <div class="hl-icon">
+                                <i class="fa-solid fa-couch"></i>
+                            </div>
+                            <div class="hl-content">
+                                <h4>Không gian ấm cúng</h4>
+                                <p>
+                                    Mang đến không gian ấm áp với nội thất gỗ,
+                                    ánh đèn vàng và bầu không khí thư giãn, phù
+                                    hợp để gặp gỡ bạn bè hoặc tận hưởng những
+                                    phút giây yên bình.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2: Thức uống chất lượng -->
+                        <div class="about-highlight-card">
+                            <div class="hl-icon">
+                                <i class="fa-solid fa-mug-hot"></i>
+                            </div>
+                            <div class="hl-content">
+                                <h4>
+                                    Thức uống pha chế từ nguyên liệu chất lượng
+                                </h4>
+                                <p>
+                                    Mỗi ly nước được pha chế từ những nguyên
+                                    liệu được tuyển chọn kỹ lưỡng, đảm bảo hương
+                                    vị thơm ngon và chất lượng trong từng ngụm.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3: Phục vụ tận tình -->
+                        <div class="about-highlight-card">
+                            <div class="hl-icon">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <div class="hl-content">
+                                <h4>Phục vụ tận tình</h4>
+                                <p>
+                                    Đội ngũ nhân viên luôn thân thiện, nhiệt
+                                    tình và sẵn sàng mang đến cho khách hàng
+                                    trải nghiệm tốt nhất.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER SECTION -->
+        <section class="banner-section">
+            <div class="container">
+                <div class="banner-box">
+                    <div class="banner-content">
+                        <h2>
+                            "Một tách cà phê ấm, một cuốn sách hay và nắng thu
+                            dịu nhẹ."
+                        </h2>
+                        <p>
+                            Ghé Autumn Coffee ngay hôm nay để tận hưởng ưu đãi
+                            15% cho bàn đặt trước trực tuyến.
+                        </p>
+                        <button
+                            class="btn btn-primary btn-lg"
+                            id="btn-banner-reserve"
+                        >
+                            Đặt bàn ngay bây giờ
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER & CONTACT SECTION -->
+        <footer class="footer" id="lien-he">
+            <div class="container footer-container">
+                <div class="footer-col footer-brand">
+                    <a href="#trang-chu" class="logo footer-logo">
+                        <span class="logo-icon"
+                            ><i class="fa-solid fa-leaf"></i
+                        ></span>
+                        <span class="logo-text"
+                            >Autumn <span>Coffee</span></span
+                        >
+                    </a>
+                    <p class="footer-tagline">
+                        Thưởng thức hương vị mùa thu trọn vẹn trong từng tách cà
+                        phê rang xay nguyên bản.
+                    </p>
+                    <div class="social-links">
+                        <a
+                            href="https://facebook.com"
+                            target="_blank"
+                            rel="noopener"
+                            class="social-icon"
+                            aria-label="Facebook"
+                            id="link-facebook"
+                            ><i class="fa-brands fa-facebook-f"></i
+                        ></a>
+                        <a
+                            href="https://instagram.com"
+                            target="_blank"
+                            rel="noopener"
+                            class="social-icon"
+                            aria-label="Instagram"
+                            id="link-instagram"
+                            ><i class="fa-brands fa-instagram"></i
+                        ></a>
+                        <a
+                            href="https://tiktok.com"
+                            target="_blank"
+                            rel="noopener"
+                            class="social-icon"
+                            aria-label="TikTok"
+                            id="link-tiktok"
+                            ><i class="fa-brands fa-tiktok"></i
+                        ></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Thông tin liên hệ</h4>
+                    <ul class="footer-info-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span
+                                >124 Phố Nguyễn Du, Phường Bến Nghé, Quận 1, TP.
+                                Hồ Chí Minh</span
+                            >
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:19008888">1900 8888</a> /
+                            <a href="tel:0909123456">0909 123 456</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:lienhe@autumncoffee.vn"
+                                >lienhe@autumncoffee.vn</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Giờ mở cửa</h4>
+                    <ul class="opening-hours">
+                        <li>
+                            <span>Thứ hai - Thứ sáu:</span>
+                            <strong>07:00 - 22:30</strong>
+                        </li>
+                        <li>
+                            <span>Thứ bảy - Chủ nhật:</span>
+                            <strong>07:00 - 23:00</strong>
+                        </li>
+                        <li class="status-open">
+                            <i class="fa-solid fa-circle"></i> Đang mở cửa đón
+                            khách
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-map">
+                    <h4 class="footer-heading">Bản đồ chỉ đường</h4>
+                    <div class="map-card" id="map-preview">
+                        <div class="map-overlay">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Xem đường đi tới Autumn Coffee</span>
+                            <a
+                                href="https://maps.google.com"
+                                target="_blank"
+                                rel="noopener"
+                                class="btn btn-sm btn-secondary"
+                                id="btn-open-maps"
+                                >Mở Google Maps</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container footer-bottom-container">
+                    <p>
+                        &copy; 2026 Autumn Coffee. Tất cả quyền được bảo lưu.
+                        Thiết kế phong cách tối giản & ấm áp.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- SIDE CART DRAWER (GIỎ HÀNG THUẦN VIỆT) -->
+        <div class="cart-drawer-backdrop" id="cart-drawer-backdrop">
+            <div class="cart-drawer" id="cart-drawer">
+                <div class="cart-drawer-header">
+                    <h3>
+                        <i class="fa-solid fa-bag-shopping"></i> Giỏ hàng của
+                        bạn
+                    </h3>
+                    <button
+                        class="cart-close-btn"
+                        id="cart-close-btn"
+                        aria-label="Đóng giỏ hàng"
+                    >
+                        &times;
+                    </button>
+                </div>
+
+                <div class="cart-drawer-body" id="cart-drawer-body">
+                    <!-- Rendered dynamically by app.js -->
+                </div>
+
+                <div class="cart-drawer-footer">
+                    <div class="cart-total-row">
+                        <span>Tổng cộng:</span>
+                        <strong id="cart-total-price">0đ</strong>
+                    </div>
+                    <button
+                        class="btn btn-primary btn-block btn-lg"
+                        id="btn-cart-checkout"
+                    >
+                        <i class="fa-solid fa-credit-card"></i>
+                        <span>Thanh toán ngay</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODAL ĐẶT BÀN -->
+        <div class="modal-backdrop" id="reservation-modal">
+            <div class="modal-card">
+                <button
+                    class="modal-close"
+                    id="modal-close"
+                    aria-label="Đóng bảng đặt bàn"
+                >
+                    &times;
+                </button>
+                <div class="modal-header">
+                    <i class="fa-solid fa-calendar-alt modal-icon"></i>
+                    <h3>Đặt bàn tại Autumn Coffee</h3>
+                    <p>
+                        Vui lòng điền thông tin để chúng tôi chuẩn bị chỗ ngồi
+                        tốt nhất cho bạn.
+                    </p>
+                </div>
+                <form class="modal-form" id="reservation-form">
+                    <div class="form-group">
+                        <label for="res-name">Họ và tên *</label>
+                        <input
+                            type="text"
+                            id="res-name"
+                            class="form-input"
+                            placeholder="Ví dụ: Nguyễn Văn A"
+                            required
+                        />
+                    </div>
+                    <div class="form-group">
+                        <label for="res-phone">Số điện thoại *</label>
+                        <input
+                            type="tel"
+                            id="res-phone"
+                            class="form-input"
+                            placeholder="0909 123 456"
+                            required
+                        />
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-date">Ngày đến *</label>
+                            <input
+                                type="date"
+                                id="res-date"
+                                class="form-input"
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="res-time">Giờ đến *</label>
+                            <input
+                                type="time"
+                                id="res-time"
+                                class="form-input"
+                                required
+                            />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-guests">Số lượng khách *</label>
+                        <select id="res-guests" class="form-input" required>
+                            <option value="1">1 người (Góc đọc sách)</option>
+                            <option value="2" selected>
+                                2 người (Bàn hẹn hò)
+                            </option>
+                            <option value="3-4">3 - 4 người (Nhóm nhỏ)</option>
+                            <option value="5+">
+                                Trên 5 người (Bàn làm việc lớn)
+                            </option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-note">Ghi chú thêm (Tùy chọn)</label>
+                        <textarea
+                            id="res-note"
+                            class="form-input"
+                            rows="2"
+                            placeholder="Ví dụ: Cần bàn gần cửa sổ..."
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Xác nhận đặt bàn
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- THÔNG BÁO TOAST -->
+        <div class="toast-container" id="toast-container"></div>
+
+        <!-- JS SCRIPT -->
+        <script src="./js/script.js"></script>
+    </body>
+</html>
